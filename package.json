@@ -18,7 +18,7 @@
         "svelte-check": "^4.7.7",
         "tailwindcss": "^4.0.0",
         "typescript": "^6.0.3",
-        "vite": "^7.0.7",
+        "vite": "^7.3.8",
         "vitest": "^5.0.5"
     },
     "dependencies": {
